@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Font faces */
+@font-face {
+  font-family: "Aeonik";
+  src: url("/src/assets/fonts/Aeonik-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Aeonik", system-ui, sans-serif;
+}
+
+
+/* Set Aeonik as default font (Tailwind v4) */
+@theme {
+  --font-sans: "Aeonik", system-ui, sans-serif;
+}
+
+/* sadnsd */
+
+
+.fc {
+  --fc-border-color: #e5e7eb;
+  --fc-today-bg-color: #f8fafc;
+}
+
+.fc .fc-toolbar-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.fc .fc-button {
+  @apply bg-black text-white rounded-lg px-3 py-1 border-none;
+}
+
+.fc .fc-button:hover {
+  @apply bg-gray-800;
+}
+

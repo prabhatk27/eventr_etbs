@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Font faces */
+@font-face {
+  font-family: "Aeonik";
+  src: url("/src/assets/fonts/Aeonik-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Aeonik", system-ui, sans-serif;
+}
+
+
+/* Set Aeonik as default font (Tailwind v4) */
+@theme {
+  --font-sans: "Aeonik", system-ui, sans-serif;
+}
